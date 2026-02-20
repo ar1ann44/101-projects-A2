@@ -1,0 +1,99 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(165, 208, 122);
+}
+
+header{
+    background-color: rgb(56, 113, 27);
+    color: white;
+    padding: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+a:hover{
+    color: rgb(0, 255, 13);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.header-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.large-text{
+    font-size: 38px;
+    text-align: center;
+    font-weight: 900;
+}
+
+.main-img{
+    display: block;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+row-gap: 20px;
+}
+
+.card{
+    background-color: rgb(126, 156, 83);
+    width: 30%;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card p{
+    margin-top: 10px;
+}
+
+/*contact*/
+
+.my-form{
+    background-color: rgb(49, 149, 53);
+    width: 70%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.input-control{
+    margin-bottom: 10px;
+    margin-top: 10px;
+    display: flex;
+}
+.input-control label{
+    width: 20%;
+}
+.input-control input,
+.input-control select,
+.input-control textarea{
+    width: 80%;
+    padding: 3px;
+}
+
+.btn{
+    background-color: rgb(7, 74, 15);
+    color: white;
+    padding: 10px;
+    border: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
